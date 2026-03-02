@@ -1,0 +1,17 @@
+Library Used: Bootstrap 5.3.3 (primary UI library)
+
+Tooltip Component (Bootstrap Tooltip)
+- Page: index.html
+- Component: Product images (.productimage) using data-bs-toggle="tooltip" and title text
+
+Datepicker Component (Flatpickr, integrated alongside Bootstrap)
+- Page: checkout.html
+- Component: Credit card expiration input (#ccExp)
+
+Button Styling (Bootstrap Buttons)
+- Pages: Site-wide
+- Component: All action buttons updated to Bootstrap button classes (e.g., .btn .btn-primary)
+
+Additional Widget (Bootstrap Accordion)
+- Page: checkout.html
+- Component: Checkout Help accordion (#helpAccordion)
